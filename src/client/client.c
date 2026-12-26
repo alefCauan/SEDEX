@@ -100,9 +100,7 @@ void client_search(Client *head)
             break;
         case 2:
             aux_client = head->next;
-            do {
-                get_char_digit("o cpf do cliente", aux.cpf);
-            } while (!validate_cpf(head, aux.cpf));
+            get_char_digit("o cpf do cliente", aux.cpf);
 
             while (aux_client) {
                 if (strcmp(aux_client->cpf, aux.cpf) == 0) {
@@ -176,11 +174,7 @@ void client_removal(Client *head)
         case 2:
             aux_client = head->next;
             previous = head;
-            do {
-                get_char_digit("o cpf do cliente", aux.cpf);
-
-            } 
-            while (!validate_cpf(head, aux.cpf));
+            get_char_digit("o cpf do cliente", aux.cpf);
 
             while (aux_client) 
             {
